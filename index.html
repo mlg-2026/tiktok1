@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOLI NETWORK • Mở Khóa Kiếm Tiền Từ Nội Dung | Facebook &amp; TikTok</title>
+    <meta name="description" content="MOLI NETWORK - Đối tác chuyên môn hóa kiếm tiền từ nội dung Facebook Content Monetization và TikTok Revenue Sharing cho Creator Việt Nam.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap');
+        
+        :root {
+            --tiktok-red: #FF0050;
+            --cyan: #00F5FF;
+            --violet: #A855F7;
+        }
+
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .font-display {
+            font-family: 'Space Grotesk', 'Inter', sans-serif;
+            font-weight: 600;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            line-height: 1.05;
+            font-weight: 700;
+            letter-spacing: -0.03em;
+        }
+
+        .service-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .nav-scrolled {
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(20px);
+        }
+
+        .dark .nav-scrolled {
+            background: rgba(10, 10, 15, 0.95);
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #FF0050, #A855F7, #00F5FF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-size: 200% 100%;
+            animation: gradient-shift 4s ease infinite;
+        }
+
+        @keyframes gradient-shift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 200% 50%; }
+        }
+
+        .tiktok-red { color: #FF0050; }
+        .cyan { color: #00F5FF; }
+
+        .light-card {
+            background: white;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+
+        .dark .light-card {
+            background: #111827;
+            border-color: #1f2937;
+        }
+
+        .dark body {
+            background-color: #0A0A0F;
+            color: #e5e7eb;
+        }
+
+        .moli-logo {
+            background: linear-gradient(135deg, #FF0050, #A855F7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-bg {
+            background: radial-gradient(circle at center, #1a1a2e 0%, #0A0A0F 70%);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-[#0A0A0F] dark:text-slate-200">
+    <!-- NAVBAR -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-white border-b border-slate-200 dark:bg-[#0A0A0F] dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-x-3">
+                    <div class="w-11 h-11 bg-gradient-to-br from-[#FF0050] via-[#A855F7] to-[#00F5FF] rounded-2xl flex items-center justify-center shadow-lg">
+                        <span class="text-white font-bold text-3xl tracking-tighter">M</span>
+                    </div>
+                    <div>
+                        <div class="font-display text-2xl font-semibold tracking-tighter text-slate-900 dark:text-white">MOLI NETWORK</div>
+                        <div class="text-[10px] text-slate-500 dark:text-slate-400 -mt-1.5">CREATOR ECOSYSTEM</div>
+                    </div>
+                </div>
+
+                <!-- Language + Theme -->
+                <div class="flex items-center gap-x-2">
+                    <!-- Language -->
+                    <div class="flex items-center bg-slate-100 dark:bg-slate-800 rounded-2xl p-1">
+                        <button onclick="switchLanguage('vi')" id="btn-vi"
+                                class="lang-btn active px-3.5 py-1.5 text-sm font-medium rounded-xl flex items-center gap-x-1">
+                            <span>🇻🇳</span>
+                        </button>
+                        <button onclick="switchLanguage('en')" id="btn-en"
+                                class="lang-btn px-3.5 py-1.5 text-sm font-medium rounded-xl flex items-center gap-x-1 text-slate-600 dark:text-slate-300">
+                            <span>🇬🇧</span>
+                        </button>
+                    </div>
+
+                    <!-- Theme Toggle -->
+                    <button onclick="toggleTheme()" id="theme-toggle"
+                            class="w-10 h-10 flex items-center justify-center rounded-2xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all">
+                        <i class="fas fa-moon text-lg dark:hidden"></i>
+                        <i class="fas fa-sun text-lg hidden dark:block"></i>
+                    </button>
+                </div>
+
+                <!-- Menu -->
+                <div class="hidden md:flex items-center gap-x-8 text-sm font-medium">
+                    <a href="#problems" class="text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white transition-colors lang-problems">Vấn đề</a>
+                    <a href="#solutions" class="text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white transition-colors lang-solutions">Giải pháp</a>
+                    <a href="#process" class="text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white transition-colors lang-process">Quy trình</a>
+                    <a href="#partnership" class="text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white transition-colors lang-partnership">Đối tác</a>
+                </div>
+
+                <div class="flex items-center gap-x-3">
+                    <button onclick="showContactModal()" 
+                            class="px-6 py-2.5 bg-slate-900 hover:bg-black text-white font-semibold text-sm rounded-2xl transition-all flex items-center gap-x-2 shadow-sm dark:bg-white dark:text-slate-900 dark:hover:bg-slate-100">
+                        <span class="lang-cta">Đăng ký tư vấn</span>
+                    </button>
+                    
+                    <button class="md:hidden w-10 h-10 flex items-center justify-center text-slate-600 dark:text-slate-300" onclick="toggleMobileMenu()">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="pt-20 pb-16 md:pt-24 md:pb-20 bg-white dark:bg-[#0A0A0F] hero-bg">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <!-- Badge -->
+            <div class="inline-flex items-center gap-x-2 px-4 py-1.5 rounded-3xl bg-white/10 border border-white/20 mb-6 backdrop-blur-sm">
+                <div class="w-2 h-2 bg-[#00F5FF] rounded-full animate-pulse"></div>
+                <span class="text-sm font-semibold text-white/90 lang-hero-badge">Hệ sinh thái Creator 2026</span>
+            </div>
+
+            <h1 class="text-6xl md:text-7xl lg:text-7xl font-display font-bold tracking-tighter leading-[1.05] mb-6 text-white">
+                <span class="lang-hero-title-1">Mở khóa</span><br>
+                <span class="gradient-text lang-hero-title-2">doanh thu từ nội dung</span><br>
+                <span class="text-white">của bạn</span>
+            </h1>
+            
+            <p class="max-w-2xl mx-auto text-xl text-white/80 mb-8 lang-hero-subtitle">
+                MOLI NETWORK giúp Creator Việt Nam kiếm tiền ổn định từ <span class="font-semibold text-white">Facebook Content Monetization</span> 
+                và <span class="font-semibold text-[#00F5FF]">TikTok Revenue Sharing</span>.
+            </p>
+
+            <!-- Trust points -->
+            <div class="flex flex-wrap justify-center gap-x-8 gap-y-3 mb-10 text-sm text-white/80">
+                <div class="flex items-center gap-x-2">
+                    <i class="fas fa-check-circle text-[#00F5FF]"></i>
+                    <span class="lang-trust1">Không phí dịch vụ upfront</span>
+                </div>
+                <div class="flex items-center gap-x-2">
+                    <i class="fas fa-check-circle text-[#00F5FF]"></i>
+                    <span class="lang-trust2">Payout an toàn &amp; minh bạch</span>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <button onclick="document.getElementById('solutions').scrollIntoView({ behavior: 'smooth' })" 
+                        class="group w-full sm:w-auto px-8 py-4 bg-white text-slate-900 font-semibold rounded-3xl flex items-center justify-center gap-x-3 hover:bg-white/90 transition-all text-lg shadow-xl">
+                    <span class="lang-explore">Khám phá giải pháp</span>
+                    <i class="fas fa-arrow-down group-hover:translate-y-0.5 transition-transform"></i>
+                </button>
+                
+                <button onclick="showContactModal()" 
+                        class="w-full sm:w-auto px-8 py-4 border border-white/40 hover:bg-white/10 text-white font-semibold rounded-3xl flex items-center justify-center gap-x-3 text-lg transition-all">
+                    <span class="lang-consult">Tư vấn miễn phí ngay</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="border-y border-slate-200 dark:border-slate-800 bg-white dark:bg-[#111827]">
+        <div class="max-w-6xl mx-auto px-6 py-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-8 text-center">
+                <div>
+                    <div class="metric text-4xl font-bold text-slate-900 dark:text-white">300+</div>
+                    <div class="text-sm text-slate-500 dark:text-slate-400 mt-1 lang-stat-1">Creator đang hợp tác</div>
+                </div>
+                <div>
+                    <div class="metric text-4xl font-bold text-slate-900 dark:text-white">500+</div>
+                    <div class="text-sm text-slate-500 dark:text-slate-400 mt-1 lang-stat-2">Cộng đồng hỗ trợ</div>
+                </div>
+                <div>
+                    <div class="metric text-4xl font-bold text-slate-900 dark:text-white">24/7</div>
+                    <div class="text-sm text-slate-500 dark:text-slate-400 mt-1 lang-stat-3">Hỗ trợ chuyên gia</div>
+                </div>
+                <div>
+                    <div class="metric text-4xl font-bold bg-gradient-to-r from-[#FF0050] to-[#A855F7] bg-clip-text text-transparent">All-in-One</div>
+                    <div class="text-sm text-slate-500 dark:text-slate-400 mt-1 lang-stat-4">Đa nền tảng</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PROBLEMS -->
+    <section id="problems" class="max-w-6xl mx-auto px-6 pt-16 pb-14">
+        <div class="text-center mb-12">
+            <div class="inline-block px-4 py-1 rounded-3xl bg-red-500/10 text-red-400 text-sm font-semibold mb-4 lang-problems-badge">THÁCH THỨC THƯỜNG GẶP</div>
+            <h2 class="section-title text-slate-900 dark:text-white lang-problems-title">Sáng tạo nội dung là chưa đủ.<br>Bạn đang bị kìm hãm bởi thuật toán.</h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="light-card rounded-3xl p-6 border border-slate-200 dark:border-slate-700">
+                <div class="w-12 h-12 flex items-center justify-center bg-red-500/10 text-red-500 rounded-2xl mb-5">
+                    <i class="fas fa-wallet text-2xl"></i>
+                </div>
+                <h3 class="font-semibold text-xl mb-2 lang-prob-1-title">Tắt kiếm tiền &amp; Lỗi Payout</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 lang-prob-1-desc">View cao nhưng không rút được tiền. Tiền bị hold, kẹt thuế hoặc tài khoản nhận tiền bị vô hiệu hóa.</p>
+            </div>
+            
+            <div class="light-card rounded-3xl p-6 border border-slate-200 dark:border-slate-700">
+                <div class="w-12 h-12 flex items-center justify-center bg-orange-500/10 text-orange-500 rounded-2xl mb-5">
+                    <i class="fas fa-chart-line text-2xl"></i>
+                </div>
+                <h3 class="font-semibold text-xl mb-2 lang-prob-2-title">Mất đề xuất (Shadowban)</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 lang-prob-2-desc">Tương tác giảm đột ngột. Video không được đẩy đề xuất mà không rõ nguyên nhân.</p>
+            </div>
+            
+            <div class="light-card rounded-3xl p-6 border border-slate-200 dark:border-slate-700">
+                <div class="w-12 h-12 flex items-center justify-center bg-amber-500/10 text-amber-500 rounded-2xl mb-5">
+                    <i class="fas fa-exclamation-triangle text-2xl"></i>
+                </div>
+                <h3 class="font-semibold text-xl mb-2 lang-prob-3-title">Lỗi bản quyền &amp; Chính sách</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 lang-prob-3-desc">Bị đánh bản quyền oan và cờ "Nội dung không nguyên gốc" dù video là nội dung gốc.</p>
+            </div>
+            
+            <div class="light-card rounded-3xl p-6 border border-slate-200 dark:border-slate-700">
+                <div class="w-12 h-12 flex items-center justify-center bg-violet-500/10 text-violet-500 rounded-2xl mb-5">
+                    <i class="fas fa-globe text-2xl"></i>
+                </div>
+                <h3 class="font-semibold text-xl mb-2 lang-prob-4-title">Muốn mở rộng sang TikTok</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-300 lang-prob-4-desc">Không biết cách đăng ký và tối ưu kiếm tiền từ chia sẻ doanh thu TikTok.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOLUTIONS -->
+    <section id="solutions" class="bg-white dark:bg-[#111827] py-16 border-y border-slate-200 dark:border-slate-800">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <div class="inline-block px-4 py-1 rounded-3xl bg-[#FF0050]/10 text-[#FF0050] text-sm font-semibold mb-4 lang-solutions-badge">GIẢI PHÁP CỦA MOLI NETWORK</div>
+                <h2 class="section-title text-slate-900 dark:text-white lang-solutions-title">Hai nền tảng.<br>Một đối tác đáng tin cậy.</h2>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8">
+                
+                <!-- Facebook -->
+                <div class="lg:col-span-7">
+                    <div class="flex items-center gap-x-3 mb-6">
+                        <div class="px-4 py-1.5 bg-blue-600 text-white text-xs font-bold tracking-widest rounded-3xl flex items-center gap-x-2">
+                            <i class="fab fa-facebook-f"></i>
+                            <span>FACEBOOK CONTENT MONETIZATION</span>
+                        </div>
+                    </div>
+                    
+                    <h3 class="text-3xl font-semibold tracking-tight mb-3 lang-fb-title">Kiếm tiền từ nội dung Meta (CM)</h3>
+                    <p class="text-slate-600 dark:text-slate-300 mb-8 lang-fb-desc">Bộ giải pháp chuyên biệt giúp bạn vượt qua mọi rào cản của thuật toán Meta.</p>
+
+                    <div class="space-y-4">
+                        <div class="service-card light-card border border-slate-200 dark:border-slate-700 rounded-3xl p-6 flex gap-6">
+                            <div class="shrink-0 w-14 h-14 bg-gradient-to-br from-blue-600 to-blue-700 rounded-2xl flex items-center justify-center">
+                                <i class="fas fa-shield-alt text-white text-3xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="font-semibold text-xl mb-1 lang-fb-card1-title">01. Page sẵn sàng kiếm tiền</h4>
+                                <p class="text-sm text-slate-600 dark:text-slate-300 lang-fb-card1-desc">Nhận ngay Fanpage đã được Meta phê duyệt Content Monetization. Trạng thái sạch. Bắt đầu kiếm tiền từ ngày đầu. Quy quyền sở hữu thuộc về bạn.</p>
+                            </div>
+                        </div>
+
+                        <div class="service-card light-card border border-slate-200 dark:border-slate-700 rounded-3xl p-6 flex gap-6">
+                            <div class="shrink-0 w-14 h-14 bg-gradient-to-br from-sky-600 to-blue-700 rounded-2xl flex items-center justify-center">
+                                <i class="fas fa-plug text-white text-3xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <h4 class="font-semibold text-xl mb-1 lang-fb-card2-title">02. Kích hoạt kiếm tiền Page hiện tại</h4>
+                                <p class="text-sm text-slate-600 dark:text-slate-300 lang-fb-card2-desc">Page đã đạt 10K followers và đủ giờ xem? Chúng tôi audit, setup payout chuẩn, rà soát vi phạm và kích hoạt Meta Content Monetization thành công.</p>
+                            </div>
+                        </div>
+
+                        <div class="service-card light-card border border-slate-200 dark:border-slate-700 rounded-3xl p-6 flex gap-6">
+                            <div class="shrink-0 w-14 h-14 bg-gradient-to-br from-amber-500 to-orange-600 rounded-2xl flex items-center justify-center">
+                                <i class="fas fa-tools text-white text-3xl"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex items-center gap-x-2 mb-1">
+                                    <h4 class="font-semibold text-xl lang-fb-card3-title">03. Xử lý lỗi &amp; Phục hồi Page</h4>
+                                    <span class="text-[10px] px-2.5 py-px bg-amber-100 dark:bg-amber-950 text-amber-700 dark:text-amber-400 rounded font-medium">ADD-ON</span>
+                                </div>
+                                <p class="text-sm text-slate-600 dark:text-slate-300 lang-fb-card3-desc">Giải quyết triệt để lỗi Payout, Shadowban, vi phạm bản quyền và "Nội dung không nguyên gốc". Kháng cáo chuyên sâu cùng đội ngũ hỗ trợ nội bộ.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TikTok NEW - TikTok Style -->
+                <div class="lg:col-span-5">
+                    <div class="highlight-new light-card border-2 border-[#FF0050] rounded-3xl p-8 h-full flex flex-col bg-gradient-to-br from-[#0A0A0F] to-[#111827] text-white">
+                        <div class="flex items-center gap-x-3 mb-4">
+                            <div class="px-4 py-1.5 bg-gradient-to-r from-[#FF0050] to-[#FF2D55] text-white text-xs font-extrabold tracking-[1.5px] rounded-3xl flex items-center gap-x-2">
+                                <i class="fab fa-tiktok"></i>
+                                <span>TIKTOK 2026</span>
+                            </div>
+                        </div>
+                        
+                        <h3 class="text-3xl font-semibold tracking-tight mb-2 lang-tiktok-title">TikTok Revenue Sharing</h3>
+                        <p class="text-[#00F5FF] font-semibold mb-6 lang-tiktok-subtitle">Kiếm tiền qua chia sẻ doanh thu nội dung chất lượng cao</p>
+                        
+                        <div class="space-y-5 flex-1 text-sm">
+                            <div class="flex gap-4">
+                                <div class="mt-0.5 text-[#00F5FF]"><i class="fas fa-check-circle"></i></div>
+                                <div>
+                                    <span class="font-semibold lang-tiktok-b1">Đăng ký &amp; Kích hoạt</span><br>
+                                    <span class="text-white/70 lang-tiktok-b1-desc">Hỗ trợ đủ điều kiện tham gia Creator Rewards, LIVE Gifts và các chương trình chia sẻ doanh thu TikTok.</span>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div class="mt-0.5 text-[#00F5FF]"><i class="fas fa-check-circle"></i></div>
+                                <div>
+                                    <span class="font-semibold lang-tiktok-b2">Tối ưu RPM &amp; Tương tác</span><br>
+                                    <span class="text-white/70 lang-tiktok-b2-desc">Chiến lược nội dung dài, giữ chân người xem, tối đa hóa thu nhập từ quảng cáo và quà tặng.</span>
+                                </div>
+                            </div>
+                            <div class="flex gap-4">
+                                <div class="mt-0.5 text-[#00F5FF]"><i class="fas fa-check-circle"></i></div>
+                                <div>
+                                    <span class="font-semibold lang-tiktok-b3">Cross-promotion từ Facebook</span><br>
+                                    <span class="text-white/70 lang-tiktok-b3-desc">Khai thác traffic từ hơn 500 cộng đồng MOLI NETWORK để tăng trưởng TikTok nhanh chóng.</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-auto pt-6 border-t border-white/20">
+                            <button onclick="showContactModal('tiktok')" 
+                                    class="w-full py-3.5 bg-gradient-to-r from-[#FF0050] to-[#FF2D55] hover:brightness-110 text-white rounded-2xl font-semibold flex items-center justify-center gap-x-2 text-sm tracking-wider transition-all">
+                                <span class="lang-tiktok-cta">BẮT ĐẦU KIẾM TIỀN TIKTOK</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" class="max-w-6xl mx-auto px-6 py-16">
+        <div class="text-center mb-12">
+            <div class="text-[#FF0050] text-sm font-semibold tracking-widest mb-3 lang-process-badge">QUY TRÌNH NHANH CHÓNG</div>
+            <h2 class="section-title text-slate-900 dark:text-white lang-process-title">Lên sóng nhanh chóng.<br>Minh bạch từng bước.</h2>
+        </div>
+
+        <div class="grid md:grid-cols-4 gap-5">
+            <div class="light-card rounded-3xl p-7 border border-slate-200 dark:border-slate-700">
+                <div class="step-number w-9 h-9 rounded-2xl flex items-center justify-center text-sm font-bold mb-6">01</div>
+                <h4 class="font-semibold mb-2 lang-step1-title">Audit &amp; Đánh giá</h4>
+                <p class="text-sm text-slate-600 dark:text-slate-300 lang-step1-desc">Phân tích tiềm năng page/TikTok, kiểm tra lịch sử vi phạm, đề xuất gói dịch vụ phù hợp.</p>
+            </div>
+            <div class="light-card rounded-3xl p-7 border border-slate-200 dark:border-slate-700">
+                <div class="step-number w-9 h-9 rounded-2xl flex items-center justify-center text-sm font-bold mb-6">02</div>
+                <h4 class="font-semibold mb-2 lang-step2-title">Ký kết hợp đồng</h4>
+                <p class="text-sm text-slate-600 dark:text-slate-300 lang-step2-desc">Thỏa thuận minh bạch, rõ ràng điều khoản và bảo vệ quyền lợi pháp lý hai bên.</p>
+            </div>
+            <div class="light-card rounded-3xl p-7 border border-slate-200 dark:border-slate-700">
+                <div class="step-number w-9 h-9 rounded-2xl flex items-center justify-center text-sm font-bold mb-6">03</div>
+                <h4 class="font-semibold mb-2 lang-step3-title">Setup &amp; Kích hoạt</h4>
+                <p class="text-sm text-slate-600 dark:text-slate-300 lang-step3-desc">Cấp page mới / Kích hoạt page cũ / Setup kiếm tiền TikTok + Payout an toàn.</p>
+            </div>
+            <div class="light-card rounded-3xl p-7 border border-slate-200 dark:border-slate-700">
+                <div class="step-number w-9 h-9 rounded-2xl flex items-center justify-center text-sm font-bold mb-6">04</div>
+                <h4 class="font-semibold mb-2 lang-step4-title">Tăng tốc &amp; Tối ưu</h4>
+                <p class="text-sm text-slate-600 dark:text-slate-300 lang-step4-desc">Phân phối nội dung vào hệ sinh thái, theo dõi chỉ số, tối ưu RPM và nhận doanh thu hàng tháng.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PARTNERSHIP -->
+    <section id="partnership" class="bg-white dark:bg-[#111827] py-16 border-y border-slate-200 dark:border-slate-800">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-semibold tracking-tight lang-partner-title">Mô hình hợp tác bền vững</h2>
+                <p class="text-slate-600 dark:text-slate-300 mt-2 lang-partner-subtitle">Không thu phí dịch vụ trước. Chúng tôi đầu tư vào sự phát triển của bạn.</p>
+            </div>
+
+            <div class="max-w-3xl mx-auto">
+                <div class="light-card rounded-3xl p-9 border border-slate-200 dark:border-slate-700">
+                    <div class="flex flex-col md:flex-row items-center gap-8">
+                        <div class="flex-1 text-center md:text-left">
+                            <div class="text-emerald-600 dark:text-emerald-400 text-xs font-bold tracking-[2px] mb-1 lang-creator-label">CAM KẾT CỦA CREATOR</div>
+                            <div class="text-6xl font-bold tabular-nums tracking-tighter mb-1 text-emerald-600 dark:text-emerald-400">50–70<span class="text-3xl align-super">%</span></div>
+                            <div class="font-semibold lang-creator-revenue">Doanh thu thuộc về bạn</div>
+                            <div class="text-sm text-slate-500 dark:text-slate-400 mt-3 lang-creator-contract">Hợp đồng đối tác chiến lược linh hoạt 2 năm</div>
+                        </div>
+                        
+                        <div class="hidden md:block w-px h-20 bg-slate-200 dark:bg-slate-700"></div>
+                        
+                        <div class="flex-1 text-center md:text-left border-t md:border-t-0 pt-6 md:pt-0 md:border-l border-slate-200 dark:border-slate-700 md:pl-8">
+                            <div class="text-[#FF0050] text-xs font-bold tracking-[2px] mb-3 lang-blue-label">MOLI NETWORK CUNG CẤP</div>
+                            <ul class="space-y-3 text-sm">
+                                <li class="flex items-start gap-x-3"><i class="fas fa-shield-alt mt-1 text-emerald-600 dark:text-emerald-400"></i> <span class="lang-blue-1">Hệ sinh thái bảo vệ &amp; hỗ trợ toàn diện</span></li>
+                                <li class="flex items-start gap-x-3"><i class="fas fa-headset mt-1 text-emerald-600 dark:text-emerald-400"></i> <span class="lang-blue-2">Đội ngũ chuyên gia Meta &amp; TikTok 24/7</span></li>
+                                <li class="flex items-start gap-x-3"><i class="fas fa-rocket mt-1 text-emerald-600 dark:text-emerald-400"></i> <span class="lang-blue-3">Traffic từ 500+ cộng đồng</span></li>
+                                <li class="flex items-start gap-x-3"><i class="fas fa-chart-line mt-1 text-emerald-600 dark:text-emerald-400"></i> <span class="lang-blue-4">Chiến lược nội dung &amp; tối ưu RPM</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="max-w-4xl mx-auto px-6 py-16">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl font-semibold tracking-tight lang-faq-title">Câu hỏi thường gặp</h2>
+        </div>
+        
+        <div class="space-y-3">
+            <div class="light-card border border-slate-200 dark:border-slate-700 rounded-3xl px-7 py-5">
+                <details class="group">
+                    <summary class="flex justify-between items-center cursor-pointer font-medium lang-faq1-q">Dịch vụ TikTok mới có giống với Facebook CM không?</summary>
+                    <div class="mt-3 text-sm text-slate-600 dark:text-slate-300 lang-faq1-a">Không giống hoàn toàn. Facebook tập trung vào in-stream ads. TikTok tập trung vào chia sẻ doanh thu từ Creator Rewards, LIVE Gifts. Chúng tôi hỗ trợ bạn trên cả hai nền tảng.</div>
+                </details>
+            </div>
+            
+            <div class="light-card border border-slate-200 dark:border-slate-700 rounded-3xl px-7 py-5">
+                <details class="group">
+                    <summary class="flex justify-between items-center cursor-pointer font-medium lang-faq2-q">Tôi có phải trả phí dịch vụ trước không?</summary>
+                    <div class="mt-3 text-sm text-slate-600 dark:text-slate-300 lang-faq2-a">Không có phí dịch vụ trước trong mô hình hợp tác. Chúng tôi chỉ chia sẻ doanh thu sau khi bạn kiếm tiền.</div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section id="contact" class="bg-[#0A0A0F] py-16 text-white">
+        <div class="max-w-3xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-display font-bold tracking-tighter mb-4 lang-final-title">Sẵn sàng mở khóa tiềm năng của bạn?</h2>
+            <p class="text-xl text-white/70 mb-8 lang-final-subtitle">Kết nối trực tiếp với chuyên gia phát triển mạng lưới MOLI NETWORK.</p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mb-10">
+                <button onclick="showContactModal()" 
+                        class="px-10 py-4 bg-white hover:bg-white/90 transition-all text-slate-900 font-semibold rounded-3xl text-lg flex items-center justify-center gap-x-3 shadow-xl">
+                    <span class="lang-final-cta">Đăng ký tư vấn miễn phí</span>
+                </button>
+                <a href="https://zalo.me/0909703160" target="_blank"
+                   class="px-8 py-4 border border-white/30 hover:bg-white/10 rounded-3xl font-semibold flex items-center justify-center gap-x-3 text-lg transition-all">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>Zalo: 090 970 31 60</span>
+                </a>
+            </div>
+
+            <div class="text-sm text-white/50">
+                Email: <a href="mailto:contact@molinetwork.co" class="hover:text-white">contact@molinetwork.co</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-slate-200 dark:border-slate-800 py-8 text-center text-xs text-slate-500 dark:text-slate-400 bg-white dark:bg-[#0A0A0F]">
+        <div class="max-w-6xl mx-auto px-6">
+            © 2026 MOLI NETWORK. Built for creators, powered by original content.
+        </div>
+    </footer>
+
+    <!-- Contact Modal -->
+    <div id="contactModal" onclick="if (event.target.id === 'contactModal') hideContactModal()" class="hidden fixed inset-0 bg-black/70 backdrop-blur-sm z-[100] flex items-center justify-center p-6">
+        <div onclick="event.stopImmediatePropagation()" class="light-card w-full max-w-lg rounded-3xl p-8 border border-slate-200 dark:border-slate-700">
+            <div class="flex justify-between items-start mb-6">
+                <div>
+                    <h3 class="font-semibold text-2xl lang-modal-title">Đăng ký tư vấn</h3>
+                    <p class="text-sm text-slate-500 dark:text-slate-400 lang-modal-subtitle">Chúng tôi sẽ liên hệ trong vòng 24 giờ</p>
+                </div>
+                <button onclick="hideContactModal()" class="text-3xl text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 leading-none">&times;</button>
+            </div>
+
+            <form id="contactForm" onsubmit="submitForm(event)">
+                <div class="grid grid-cols-1 gap-4">
+                    <div>
+                        <label class="text-xs font-medium text-slate-500 dark:text-slate-400 lang-form-name">Họ và tên</label>
+                        <input type="text" id="name" required class="mt-1.5 w-full bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 rounded-2xl px-4 py-3 text-sm focus:outline-none focus:border-[#FF0050]">
+                    </div>
+                    
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="text-xs font-medium text-slate-500 dark:text-slate-400 lang-form-phone">Số điện thoại / Zalo</label>
+                            <input type="tel" id="phone" required class="mt-1.5 w-full bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 rounded-2xl px-4 py-3 text-sm focus:outline-none focus:border-[#FF0050]">
+                        </div>
+                        <div>
+                            <label class="text-xs font-medium text-slate-500 dark:text-slate-400 lang-form-email">Email</label>
+                            <input type="email" id="email" required class="mt-1.5 w-full bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 rounded-2xl px-4 py-3 text-sm focus:outline-none focus:border-[#FF0050]">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="text-xs font-medium text-slate-500 dark:text-slate-400 lang-form-service">Bạn quan tâm dịch vụ nào?</label>
+                        <select id="service" class="mt-1.5 w-full bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 rounded-2xl px-4 py-3 text-sm focus:outline-none focus:border-[#FF0050]">
+                            <option value="both" class="lang-form-both">Cả Facebook CM + TikTok (Khuyến nghị)</option>
+                            <option value="facebook" class="lang-form-fb">Facebook Content Monetization</option>
+                            <option value="tiktok" class="lang-form-tiktok">TikTok Revenue Sharing (Mới)</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="text-xs font-medium text-slate-500 dark:text-slate-400 lang-form-message">Thông tin thêm</label>
+                        <textarea id="message" rows="3" class="mt-1.5 w-full bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-600 rounded-3xl px-4 py-3 text-sm focus:outline-none focus:border-[#FF0050]" placeholder="Số followers, view trung bình..."></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" 
+                        class="mt-6 w-full py-4 bg-gradient-to-r from-[#FF0050] to-[#FF2D55] text-white rounded-2xl font-semibold flex items-center justify-center gap-x-2 transition-all">
+                    <span class="lang-form-submit">GỬI YÊU CẦU TƯ VẤN</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        function initDarkMode() {
+            if (localStorage.getItem('theme') === 'dark' || 
+                (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+                document.documentElement.classList.add('dark');
+            }
+        }
+
+        function toggleTheme() {
+            const html = document.documentElement;
+            html.classList.toggle('dark');
+            localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+        }
+
+        const translations = {
+            vi: { /* Vietnamese translations - same as before but updated for MOLI */ 
+                'lang-problems': 'Vấn đề', 'lang-solutions': 'Giải pháp', 'lang-process': 'Quy trình', 'lang-partnership': 'Đối tác',
+                'lang-cta': 'Đăng ký tư vấn', 'lang-hero-badge': 'Hệ sinh thái Creator 2026',
+                'lang-hero-title-1': 'Mở khóa', 'lang-hero-title-2': 'doanh thu từ nội dung của bạn',
+                'lang-hero-subtitle': 'MOLI NETWORK giúp Creator Việt Nam kiếm tiền ổn định từ Facebook Content Monetization và TikTok Revenue Sharing.',
+                'lang-explore': 'Khám phá giải pháp', 'lang-consult': 'Tư vấn miễn phí ngay',
+                'lang-trust1': 'Không phí dịch vụ upfront', 'lang-trust2': 'Payout an toàn & minh bạch',
+                'lang-stat-1': 'Creator đang hợp tác', 'lang-stat-2': 'Cộng đồng hỗ trợ', 'lang-stat-3': 'Hỗ trợ chuyên gia', 'lang-stat-4': 'Đa nền tảng',
+                'lang-problems-badge': 'THÁCH THỨC THƯỜNG GẶP', 'lang-problems-title': 'Sáng tạo nội dung là chưa đủ.<br>Bạn đang bị kìm hãm bởi thuật toán.',
+                'lang-prob-1-title': 'Tắt kiếm tiền & Lỗi Payout', 'lang-prob-1-desc': 'View cao nhưng không rút được tiền. Tiền bị hold, kẹt thuế hoặc tài khoản nhận tiền bị vô hiệu hóa.',
+                'lang-prob-2-title': 'Mất đề xuất (Shadowban)', 'lang-prob-2-desc': 'Tương tác giảm đột ngột. Video không được đẩy đề xuất mà không rõ nguyên nhân.',
+                'lang-prob-3-title': 'Lỗi bản quyền & Chính sách', 'lang-prob-3-desc': 'Bị đánh bản quyền oan và cờ "Nội dung không nguyên gốc" dù video là nội dung gốc.',
+                'lang-prob-4-title': 'Muốn mở rộng sang TikTok', 'lang-prob-4-desc': 'Không biết cách đăng ký và tối ưu kiếm tiền từ chia sẻ doanh thu TikTok.',
+                'lang-solutions-badge': 'GIẢI PHÁP CỦA MOLI NETWORK', 'lang-solutions-title': 'Hai nền tảng.<br>Một đối tác đáng tin cậy.',
+                'lang-fb-title': 'Kiếm tiền từ nội dung Meta (CM)', 'lang-fb-desc': 'Bộ giải pháp chuyên biệt giúp bạn vượt qua mọi rào cản của thuật toán Meta.',
+                'lang-fb-card1-title': '01. Page sẵn sàng kiếm tiền', 'lang-fb-card1-desc': 'Nhận ngay Fanpage đã được Meta phê duyệt Content Monetization. Trạng thái sạch. Bắt đầu kiếm tiền từ ngày đầu.',
+                'lang-fb-card2-title': '02. Kích hoạt kiếm tiền Page hiện tại', 'lang-fb-card2-desc': 'Page đã đạt 10K followers và đủ giờ xem? Chúng tôi audit, setup payout chuẩn và kích hoạt Meta Content Monetization thành công.',
+                'lang-fb-card3-title': '03. Xử lý lỗi & Phục hồi Page', 'lang-fb-card3-desc': 'Giải quyết triệt để lỗi Payout, Shadowban, vi phạm bản quyền. Kháng cáo chuyên sâu cùng đội ngũ hỗ trợ nội bộ.',
+                'lang-tiktok-title': 'TikTok Revenue Sharing', 'lang-tiktok-subtitle': 'Kiếm tiền qua chia sẻ doanh thu nội dung chất lượng cao',
+                'lang-tiktok-b1': 'Đăng ký & Kích hoạt', 'lang-tiktok-b1-desc': 'Hỗ trợ đủ điều kiện tham gia Creator Rewards, LIVE Gifts và các chương trình chia sẻ doanh thu TikTok.',
+                'lang-tiktok-b2': 'Tối ưu RPM & Tương tác', 'lang-tiktok-b2-desc': 'Chiến lược nội dung dài, giữ chân người xem, tối đa hóa thu nhập từ quảng cáo và quà tặng.',
+                'lang-tiktok-b3': 'Cross-promotion từ Facebook', 'lang-tiktok-b3-desc': 'Khai thác traffic từ hơn 500 cộng đồng MOLI NETWORK để tăng trưởng TikTok nhanh chóng.',
+                'lang-tiktok-cta': 'BẮT ĐẦU KIẾM TIỀN TIKTOK',
+                'lang-process-badge': 'QUY TRÌNH NHANH CHÓNG', 'lang-process-title': 'Lên sóng nhanh chóng.<br>Minh bạch từng bước.',
+                'lang-step1-title': 'Audit & Đánh giá', 'lang-step1-desc': 'Phân tích tiềm năng page/TikTok, kiểm tra lịch sử vi phạm, đề xuất gói dịch vụ phù hợp.',
+                'lang-step2-title': 'Ký kết hợp đồng', 'lang-step2-desc': 'Thỏa thuận minh bạch, rõ ràng điều khoản và bảo vệ quyền lợi pháp lý hai bên.',
+                'lang-step3-title': 'Setup & Kích hoạt', 'lang-step3-desc': 'Cấp page mới / Kích hoạt page cũ / Setup kiếm tiền TikTok + Payout an toàn.',
+                'lang-step4-title': 'Tăng tốc & Tối ưu', 'lang-step4-desc': 'Phân phối nội dung vào hệ sinh thái, theo dõi chỉ số, tối ưu RPM và nhận doanh thu hàng tháng.',
+                'lang-partner-title': 'Mô hình hợp tác bền vững', 'lang-partner-subtitle': 'Không thu phí dịch vụ trước. Chúng tôi đầu tư vào sự phát triển của bạn.',
+                'lang-creator-label': 'CAM KẾT CỦA CREATOR', 'lang-creator-revenue': 'Doanh thu thuộc về bạn', 'lang-creator-contract': 'Hợp đồng đối tác chiến lược linh hoạt 2 năm',
+                'lang-blue-label': 'MOLI NETWORK CUNG CẤP',
+                'lang-blue-1': 'Hệ sinh thái bảo vệ & hỗ trợ toàn diện', 'lang-blue-2': 'Đội ngũ chuyên gia Meta & TikTok 24/7',
+                'lang-blue-3': 'Traffic từ 500+ cộng đồng', 'lang-blue-4': 'Chiến lược nội dung & tối ưu RPM',
+                'lang-faq-title': 'Câu hỏi thường gặp',
+                'lang-faq1-q': 'Dịch vụ TikTok mới có giống với Facebook CM không?',
+                'lang-faq1-a': 'Không giống hoàn toàn. Facebook tập trung vào in-stream ads. TikTok tập trung vào chia sẻ doanh thu từ Creator Rewards, LIVE Gifts. Chúng tôi hỗ trợ bạn trên cả hai nền tảng.',
+                'lang-faq2-q': 'Tôi có phải trả phí dịch vụ trước không?',
+                'lang-faq2-a': 'Không có phí dịch vụ trước trong mô hình hợp tác. Chúng tôi chỉ chia sẻ doanh thu sau khi bạn kiếm tiền.',
+                'lang-final-title': 'Sẵn sàng mở khóa tiềm năng của bạn?',
+                'lang-final-subtitle': 'Kết nối trực tiếp với chuyên gia phát triển mạng lưới MOLI NETWORK.',
+                'lang-final-cta': 'Đăng ký tư vấn miễn phí',
+                'lang-modal-title': 'Đăng ký tư vấn', 'lang-modal-subtitle': 'Chúng tôi sẽ liên hệ trong vòng 24 giờ',
+                'lang-form-name': 'Họ và tên', 'lang-form-phone': 'Số điện thoại / Zalo', 'lang-form-email': 'Email',
+                'lang-form-service': 'Bạn quan tâm dịch vụ nào?',
+                'lang-form-both': 'Cả Facebook CM + TikTok (Khuyến nghị)',
+                'lang-form-fb': 'Facebook Content Monetization',
+                'lang-form-tiktok': 'TikTok Revenue Sharing (Mới)',
+                'lang-form-submit': 'GỬI YÊU CẦU TƯ VẤN',
+            },
+            en: { /* English translations */ 
+                'lang-problems': 'Problems', 'lang-solutions': 'Solutions', 'lang-process': 'Process', 'lang-partnership': 'Partnership',
+                'lang-cta': 'Get Free Consultation', 'lang-hero-badge': 'Creator Ecosystem 2026',
+                'lang-hero-title-1': 'Unlock', 'lang-hero-title-2': 'revenue from your content',
+                'lang-hero-subtitle': 'MOLI NETWORK helps Vietnamese creators earn steadily from Facebook Content Monetization and TikTok Revenue Sharing.',
+                'lang-explore': 'Explore Solutions', 'lang-consult': 'Free Consultation Now',
+                'lang-trust1': 'No upfront service fees', 'lang-trust2': 'Safe & transparent payout',
+                'lang-stat-1': 'Creators Partnered', 'lang-stat-2': 'Supporting Communities', 'lang-stat-3': 'Expert Support', 'lang-stat-4': 'Multi-Platform',
+                'lang-problems-badge': 'COMMON CHALLENGES', 'lang-problems-title': 'Creating content is not enough.<br>You are being held back by the algorithm.',
+                'lang-prob-1-title': 'Monetization Disabled & Payout Issues', 'lang-prob-1-desc': 'High views but cannot withdraw earnings. Funds held, tax issues, or payout account disabled.',
+                'lang-prob-2-title': 'Shadowban & Reach Drop', 'lang-prob-2-desc': 'Sudden drop in engagement. Videos stop getting recommended without clear reason.',
+                'lang-prob-3-title': 'Copyright & Policy Violations', 'lang-prob-3-desc': 'False copyright claims and "Unoriginal Content" flags even on original videos.',
+                'lang-prob-4-title': 'Want to Expand to TikTok', 'lang-prob-4-desc': 'Don’t know how to qualify and optimize for TikTok revenue sharing programs.',
+                'lang-solutions-badge': 'OUR SOLUTIONS', 'lang-solutions-title': 'Two platforms.<br>One trusted partner.',
+                'lang-fb-title': 'Earn from Meta Content (CM)', 'lang-fb-desc': 'Specialized solutions to overcome all Meta algorithm barriers.',
+                'lang-fb-card1-title': '01. Ready-to-Monetize Pages', 'lang-fb-card1-desc': 'Get a Fanpage already approved by Meta for Content Monetization. Clean status. Start earning from Day 1. Full ownership belongs to you.',
+                'lang-fb-card2-title': '02. Activate Monetization on Existing Pages', 'lang-fb-card2-desc': 'Have 10K+ followers and enough watch time? We audit, set up proper payout, and successfully activate Meta Content Monetization.',
+                'lang-fb-card3-title': '03. Fix Issues & Recover Pages', 'lang-fb-card3-desc': 'Resolve Payout issues, Shadowban, Copyright claims. In-depth appeals with internal support team.',
+                'lang-tiktok-title': 'TikTok Revenue Sharing', 'lang-tiktok-subtitle': 'Earn through content revenue sharing programs',
+                'lang-tiktok-b1': 'Eligibility & Activation', 'lang-tiktok-b1-desc': 'Help you meet requirements for Creator Rewards, LIVE Gifts, and TikTok revenue sharing programs.',
+                'lang-tiktok-b2': 'RPM & Engagement Optimization', 'lang-tiktok-b2-desc': 'Content strategy for longer videos, better retention, and higher earnings from ads & gifts.',
+                'lang-tiktok-b3': 'Cross-Promotion from Facebook', 'lang-tiktok-b3-desc': 'Leverage traffic from 500+ MOLI NETWORK communities to grow your TikTok fast.',
+                'lang-tiktok-cta': 'START TIKTOK MONETIZATION',
+                'lang-process-badge': 'FAST-TRACK ONBOARDING', 'lang-process-title': 'Go live quickly.<br>Transparent at every step.',
+                'lang-step1-title': 'Audit & Evaluation', 'lang-step1-desc': 'Analyze page/TikTok potential, check violation history, and recommend the right package.',
+                'lang-step2-title': 'Contract Signing', 'lang-step2-desc': 'Transparent agreement with clear terms and legal protection for both parties.',
+                'lang-step3-title': 'Setup & Activation', 'lang-step3-desc': 'New page delivery / Existing page activation / TikTok monetization setup with secure payout.',
+                'lang-step4-title': 'Growth & Optimization', 'lang-step4-desc': 'Content distribution into ecosystem, performance tracking, RPM optimization, and monthly payouts.',
+                'lang-partner-title': 'Sustainable Partnership Model', 'lang-partner-subtitle': 'No upfront service fees. We invest in your growth.',
+                'lang-creator-label': 'CREATOR\'S COMMITMENT', 'lang-creator-revenue': 'Revenue goes to you', 'lang-creator-contract': 'Flexible 2-year strategic partnership',
+                'lang-blue-label': 'WHAT MOLI NETWORK DELIVERS',
+                'lang-blue-1': 'Full ecosystem protection & support', 'lang-blue-2': '24/7 Meta & TikTok expert team',
+                'lang-blue-3': 'Traffic from 500+ communities', 'lang-blue-4': 'Content strategy & RPM optimization',
+                'lang-faq-title': 'Frequently Asked Questions',
+                'lang-faq1-q': 'Is the new TikTok service the same as Facebook CM?',
+                'lang-faq1-a': 'No. Facebook focuses on in-stream ads. TikTok focuses on revenue sharing through Creator Rewards and LIVE Gifts. We support you on both platforms.',
+                'lang-faq2-q': 'Do I have to pay any upfront service fees?',
+                'lang-faq2-a': 'No upfront fees in our partnership model. We only share revenue after you earn.',
+                'lang-final-title': 'Ready to unlock your potential?',
+                'lang-final-subtitle': 'Connect directly with MOLI NETWORK development experts.',
+                'lang-final-cta': 'Get Free Consultation',
+                'lang-modal-title': 'Request Consultation', 'lang-modal-subtitle': 'We will contact you within 24 hours',
+                'lang-form-name': 'Full Name', 'lang-form-phone': 'Phone / Zalo', 'lang-form-email': 'Email',
+                'lang-form-service': 'Which service are you interested in?',
+                'lang-form-both': 'Both Facebook CM + TikTok (Recommended)',
+                'lang-form-fb': 'Facebook Content Monetization',
+                'lang-form-tiktok': 'TikTok Revenue Sharing (New)',
+                'lang-form-submit': 'SUBMIT CONSULTATION REQUEST',
+            }
+        };
+
+        let currentLang = 'vi';
+
+        function switchLanguage(lang) {
+            currentLang = lang;
+            document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            
+            document.querySelectorAll('[class*="lang-"]').forEach(el => {
+                const key = Array.from(el.classList).find(c => c.startsWith('lang-'));
+                if (key && translations[lang][key]) {
+                    if (!['INPUT','TEXTAREA','SELECT'].includes(el.tagName)) {
+                        el.innerHTML = translations[lang][key];
+                    }
+                }
+            });
+        }
+
+        function init() {
+            initDarkMode();
+            
+            // Default Vietnamese
+            document.getElementById('btn-vi').classList.add('active');
+            
+            // Navbar scroll
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                navbar.classList.toggle('nav-scrolled', window.scrollY > 20);
+            });
+            
+            console.log('%c[MOLI NETWORK] TikTok-style landing page ready.', 'color:#FF0050');
+        }
+
+        window.onload = init;
+
+        // Modal functions (same as before)
+        function showContactModal(prefill = null) {
+            const modal = document.getElementById('contactModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            if (prefill === 'tiktok') document.getElementById('service').value = 'tiktok';
+        }
+        
+        function hideContactModal() {
+            const modal = document.getElementById('contactModal');
+            modal.classList.remove('flex');
+            modal.classList.add('hidden');
+        }
+        
+        function submitForm(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button[type="submit"]');
+            btn.innerHTML = 'ĐANG GỬI...';
+            setTimeout(() => {
+                alert(currentLang === 'vi' ? 'Cảm ơn! Chúng tôi sẽ liên hệ sớm.' : 'Thank you! We will contact you soon.');
+                hideContactModal();
+                e.target.reset();
+            }, 1200);
+        }
+        
+        function toggleMobileMenu() { /* simple mobile menu */ }
+    </script>
+</body>
+</html>
